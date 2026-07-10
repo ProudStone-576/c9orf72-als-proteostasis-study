@@ -1,0 +1,59 @@
+# gene_sets.yaml
+# Curated C9orf72-ALS mechanism gene sets used for gene-set scoring and
+# mechanism-relevance calculations. These are ILLUSTRATIVE, literature-derived
+# marker sets for hypothesis generation, NOT exhaustive pathway definitions.
+# Replace / extend with MSigDB, Reactome, or GO sets for real analyses.
+# Gene symbols are HGNC. Verify current symbols with mygene before real runs.
+
+mechanisms:
+  rna_toxicity:
+    description: RNA foci from GGGGCC repeat sequestering RNA-binding proteins.
+    genes: [C9orf72, HNRNPA1, HNRNPA2B1, SRSF1, PURA, ADARB2, HNRNPH1, NCL]
+
+  dipeptide_repeat_toxicity:
+    description: Toxic DPR proteins (poly-GA/GP/GR/PA/PR) from RAN translation.
+    genes: [C9orf72, RPS6, RPL7, EIF3, RANGAP1, KPNA2, NUP62]
+
+  nucleocytoplasmic_transport:
+    description: Disrupted nuclear import/export and nuclear pore integrity.
+    genes: [RANGAP1, NUP205, NUP62, NUP107, KPNB1, KPNA2, TNPO1, XPO1, RAN, NUP98]
+
+  stress_granules:
+    description: Aberrant stress granule dynamics and TDP-43 mislocalization.
+    genes: [TARDBP, G3BP1, TIA1, ATXN2, CAPRIN1, FUS, EIF2AK3, EIF2S1]
+
+  autophagy:
+    description: Autophagy-lysosome pathway; C9orf72 acts in this pathway.
+    genes: [C9orf72, SQSTM1, MAP1LC3B, OPTN, TBK1, ULK1, ATG5, ATG7, WDFY3, RAB7A]
+
+  mitochondrial_dysfunction:
+    description: Bioenergetic failure and mitochondrial damage.
+    genes: [PINK1, PRKN, TOMM20, SOD1, COX4I1, NDUFS1, ATP5F1A, VDAC1, CHCHD10]
+
+  protein_homeostasis:
+    description: Proteostasis, UPS, chaperones, ER stress.
+    genes: [VCP, UBQLN2, HSPA8, HSPB1, DNAJB1, PSMB5, SQSTM1, SEL1L, HSPA5]
+
+  neuroinflammation:
+    description: Microglial/astrocytic activation and inflammatory signaling.
+    genes: [TREM2, TYROBP, C1QA, C1QB, AIF1, GFAP, IL6, TNF, NFKB1, CX3CR1]
+
+  axonal_transport:
+    description: Impaired anterograde/retrograde axonal transport.
+    genes: [KIF5A, DCTN1, TUBA4A, NEFH, NEFL, KIF1B, DYNC1H1, PRPH]
+
+  synaptic_dysfunction:
+    description: Synaptic loss and excitotoxicity.
+    genes: [GRIA1, GRIN1, SYN1, SYP, DLG4, SLC1A2, GLS, HOMER1, SNAP25]
+
+# Genes considered directly on-mechanism for C9orf72 (used to boost
+# mechanism_relevance_score for compounds that target them).
+core_c9orf72_targets:
+  - C9orf72
+  - TARDBP
+  - RANGAP1
+  - TBK1
+  - SQSTM1
+  - ATXN2
+  - XPO1
+  - VCP

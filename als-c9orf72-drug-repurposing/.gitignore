@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — never commit raw or processed patient data
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+!data/metadata/            # metadata templates ARE tracked
+# Keep metadata templates but ignore bulk downloads placed there
+data/metadata/*.tsv
+data/metadata/*.csv.gz
+
+# Reports — keep structure, ignore large generated binaries if desired
+# (figures/tables are small here, so they are tracked by default)
+reports/environment_versions.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

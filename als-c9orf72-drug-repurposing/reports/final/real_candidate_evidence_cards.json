@@ -1,0 +1,192 @@
+[
+  {
+    "compound": "bi-2536",
+    "mechanism_class": "neuroinflammation_bet",
+    "signature_reversal_score": 1.0,
+    "mechanism_relevance_score": 0.55,
+    "n_reversing_experiments": 17,
+    "gene_overlap": 32,
+    "best_adj_p": 0.0012,
+    "weighted_evidence_score": 0.3825,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "wye-125132",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.525,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 10,
+    "gene_overlap": 17,
+    "best_adj_p": 0.0134,
+    "weighted_evidence_score": 0.2926,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "ink-128",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.482,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 7,
+    "gene_overlap": 21,
+    "best_adj_p": 0.0053,
+    "weighted_evidence_score": 0.2795,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "nvp-bez235",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.463,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 7,
+    "gene_overlap": 19,
+    "best_adj_p": 0.0012,
+    "weighted_evidence_score": 0.274,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "radicicol",
+    "mechanism_class": "proteostasis",
+    "signature_reversal_score": 0.554,
+    "mechanism_relevance_score": 0.7,
+    "n_reversing_experiments": 8,
+    "gene_overlap": 24,
+    "best_adj_p": 0.0061,
+    "weighted_evidence_score": 0.2711,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "ql-xii-47",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.427,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 5,
+    "gene_overlap": 22,
+    "best_adj_p": 0.0153,
+    "weighted_evidence_score": 0.263,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "osi-027",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.416,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 6,
+    "gene_overlap": 15,
+    "best_adj_p": 0.0072,
+    "weighted_evidence_score": 0.2599,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "torin-1",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.394,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 5,
+    "gene_overlap": 14,
+    "best_adj_p": 0.0199,
+    "weighted_evidence_score": 0.2531,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "gdc-0980",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.39,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 3,
+    "gene_overlap": 8,
+    "best_adj_p": 0.0272,
+    "weighted_evidence_score": 0.2519,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  },
+  {
+    "compound": "sirolimus",
+    "mechanism_class": "autophagy_mtor",
+    "signature_reversal_score": 0.373,
+    "mechanism_relevance_score": 0.9,
+    "n_reversing_experiments": 3,
+    "gene_overlap": 10,
+    "best_adj_p": 0.0133,
+    "weighted_evidence_score": 0.2468,
+    "risk_penalty_missing_data": 0.4,
+    "pending_manual_curation": [
+      "cns_relevance",
+      "prior_neurodegeneration_evidence",
+      "safety_evidence",
+      "evidence_quality",
+      "cross-dataset replication"
+    ],
+    "disclaimer": "Computational hypothesis only. Reversal != efficacy. Requires experimental validation and clinical evaluation."
+  }
+]

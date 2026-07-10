@@ -3,7 +3,7 @@
 Working repository for **computational, hypothesis-generation** work on
 amyotrophic lateral sclerosis (ALS). It bundles exploratory analysis of ALS
 clinical/lab datasets together with a self-contained C9orf72 drug-repurposing
-study (included as a submodule).
+study (in `als-c9orf72-drug-repurposing/`).
 
 > ⚠️ **Hypothesis generation only.** Nothing here is a treatment, diagnosis,
 > dose, supplement, or clinical recommendation. No compound is claimed to cure,
@@ -31,25 +31,17 @@ If you clone this repo you will **not** receive any dataset — that is intended
 ```
 .
 ├── Untitled.ipynb                 exploratory ALS clinical/lab EDA (outputs stripped)
-├── als-c9orf72-drug-repurposing/  C9orf72-ALS study (git submodule, see its README)
+├── als-c9orf72-drug-repurposing/  C9orf72-ALS study (src, tests, configs, reports)
 ├── settings/                      local tooling config
 └── .gitignore                     data & secret exclusions
 ```
 
 The substantive scientific pipeline — disease signature, compound reversal,
-candidate prioritization, reports, and tests — lives in the
-**`als-c9orf72-drug-repurposing`** submodule. Read
+candidate prioritization, reports, and tests — lives in
+**`als-c9orf72-drug-repurposing/`**. Read
 [`als-c9orf72-drug-repurposing/README.md`](als-c9orf72-drug-repurposing/README.md)
 for methods, the headline association (C9orf72 loss ↔ a C9-selective
 proteostasis-stress program — association, not causation), and how to reproduce.
-
-## Getting the submodule
-
-```bash
-git clone --recurse-submodules <this-repo-url>
-# or, after a plain clone:
-git submodule update --init --recursive
-```
 
 ## Notebooks
 

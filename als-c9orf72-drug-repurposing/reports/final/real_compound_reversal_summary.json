@@ -1,0 +1,136 @@
+{
+  "note": "Hypothesis generation only. Reversal rank != efficacy. Requires experimental validation and clinical evaluation. No clinical claims.",
+  "source": "LINCS L1000 Chem Pert (up/down) via Enrichr API",
+  "disease_signature": {
+    "tissue": "cerebellum",
+    "n_up": 150,
+    "n_down": 150
+  },
+  "ranking_metric": "reproducibility: # LINCS experiments significantly reversing the signature (adj_p<0.05), concordant in both directions preferred; ties broken by total gene overlap.",
+  "directionality": "Reversal is one-directional: drugs significantly SUPPRESS the disease-UP program; no LINCS drug significantly RESTORES the disease-DOWN genes (concordant-both-directions drugs = 0).",
+  "n_drugs_scored": 3277,
+  "n_reversers": 96,
+  "n_concordant_reversers": 0,
+  "top15_reversers": [
+    {
+      "drug": "bi-2536",
+      "n_sig_reversing": 17.0,
+      "total_overlap": 32.0,
+      "revUP_n_sig": 17.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.0011907634723931357
+    },
+    {
+      "drug": "wye-125132",
+      "n_sig_reversing": 10.0,
+      "total_overlap": 17.0,
+      "revUP_n_sig": 10.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.013449474999987941
+    },
+    {
+      "drug": "i-bet151",
+      "n_sig_reversing": 9.0,
+      "total_overlap": 21.0,
+      "revUP_n_sig": 9.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.001225759089900166
+    },
+    {
+      "drug": "radicicol",
+      "n_sig_reversing": 8.0,
+      "total_overlap": 24.0,
+      "revUP_n_sig": 8.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.006138185303762936
+    },
+    {
+      "drug": "(+)-jq1",
+      "n_sig_reversing": 8.0,
+      "total_overlap": 18.0,
+      "revUP_n_sig": 8.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.011070863235676923
+    },
+    {
+      "drug": "ink-128",
+      "n_sig_reversing": 7.0,
+      "total_overlap": 21.0,
+      "revUP_n_sig": 7.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.005342139378768678
+    },
+    {
+      "drug": "pfi-1",
+      "n_sig_reversing": 7.0,
+      "total_overlap": 20.0,
+      "revUP_n_sig": 7.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.010928075886992239
+    },
+    {
+      "drug": "geldanamycin",
+      "n_sig_reversing": 7.0,
+      "total_overlap": 19.0,
+      "revUP_n_sig": 7.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.004832750416996678
+    },
+    {
+      "drug": "nvp-bez235",
+      "n_sig_reversing": 7.0,
+      "total_overlap": 19.0,
+      "revUP_n_sig": 7.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.001225759089900166
+    },
+    {
+      "drug": "osi-027",
+      "n_sig_reversing": 6.0,
+      "total_overlap": 15.0,
+      "revUP_n_sig": 6.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.007246500275051263
+    },
+    {
+      "drug": "ql-xii-47",
+      "n_sig_reversing": 5.0,
+      "total_overlap": 22.0,
+      "revUP_n_sig": 5.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.01529832632133426
+    },
+    {
+      "drug": "torin-1",
+      "n_sig_reversing": 5.0,
+      "total_overlap": 14.0,
+      "revUP_n_sig": 5.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.01990384048399129
+    },
+    {
+      "drug": "linifanib",
+      "n_sig_reversing": 4.0,
+      "total_overlap": 21.0,
+      "revUP_n_sig": 4.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.001225759089900166
+    },
+    {
+      "drug": "i-bet",
+      "n_sig_reversing": 4.0,
+      "total_overlap": 18.0,
+      "revUP_n_sig": 4.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.004832750416996678
+    },
+    {
+      "drug": "mitoxantrone",
+      "n_sig_reversing": 4.0,
+      "total_overlap": 17.0,
+      "revUP_n_sig": 4.0,
+      "revDOWN_n_sig": 0.0,
+      "best_adjp": 0.009818849216562977
+    }
+  ]
+}

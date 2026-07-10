@@ -1,0 +1,58 @@
+# project_config.yaml
+# Central configuration for the ALS C9orf72 drug-repurposing pipeline.
+# All hard-coded values live here, not in source code.
+
+project:
+  name: als-c9orf72-drug-repurposing
+  version: 0.1.0
+  description: >
+    Computational hypothesis-generation pipeline for C9orf72-associated ALS
+    drug repurposing. Hypothesis generation only. Not clinical advice.
+
+reproducibility:
+  random_seed: 42
+  log_package_versions: true
+  versions_log_path: reports/environment_versions.txt
+
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  data_metadata: data/metadata
+  data_external: data/external
+  reports_figures: reports/figures
+  reports_tables: reports/tables
+  reports_final: reports/final
+
+# Differential expression thresholds. Justify any change in the protocol.
+differential_expression:
+  min_expression_count: 10        # min raw count/intensity to keep a gene
+  min_samples_expressed: 0.2      # fraction of samples that must express gene
+  test: mann_whitney              # {t_test, mann_whitney}
+  multiple_testing: fdr_bh        # Benjamini-Hochberg
+  padj_threshold: 0.05
+  log2fc_threshold: 1.0
+  signature_top_n: 200            # genes per direction for the disease signature
+
+# Replication across independent datasets.
+replication:
+  min_datasets: 2
+  rank_correlation: spearman
+  direction_agreement_min: 0.5    # fraction of shared sig genes agreeing in sign
+  consensus_requires_replication: true
+
+# Compound reversal analysis.
+compounds:
+  reversal_method: both           # {correlation, overlap, both}
+  min_signature_overlap: 10       # min shared genes to trust a reversal score
+  perturbation_source: synthetic  # {synthetic, lincs, cmap} (synthetic for demo)
+
+synthetic_demo:
+  enabled: true
+  n_genes: 2000
+  n_disease_samples: 20
+  n_control_samples: 20
+  n_signature_genes: 150          # true DE genes injected
+  effect_size: 1.5                # injected log2FC magnitude
+  noise_sd: 1.0
+  n_compounds: 40
+  n_reversing_compounds: 5        # compounds engineered to reverse the signature

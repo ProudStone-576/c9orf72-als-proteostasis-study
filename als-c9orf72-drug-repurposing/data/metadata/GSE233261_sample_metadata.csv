@@ -1,0 +1,8 @@
+,cell type,collection day,Sex,genotype,treatment,condition
+Control_841,induced pluripotent stem cell derived neurons,39,male,Healthy Control,none,control
+Control_OX3-6,induced pluripotent stem cell derived neurons,39,male,Healthy Control,none,control
+Control_840,induced pluripotent stem cell derived neurons,39,female,Healthy Control,none,control
+OXC9-01-07,induced pluripotent stem cell derived neurons,39,male,C9orf72 expansion,none,disease
+OXC9-04-12,induced pluripotent stem cell derived neurons,39,male,C9orf72 expansion,none,disease
+OXC9-02-02,induced pluripotent stem cell derived neurons,39,female,C9orf72 expansion,none,disease
+OXC9-02-03,induced pluripotent stem cell derived neurons,39,female,C9orf72 expansion,none,disease

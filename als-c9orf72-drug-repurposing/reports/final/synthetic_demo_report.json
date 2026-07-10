@@ -1,0 +1,109 @@
+{
+  "SYNTHETIC": true,
+  "banner": "SYNTHETIC DATA \u2014 for pipeline demonstration only. Not real patients. No biological or clinical conclusions may be drawn.",
+  "seed": 42,
+  "qc_cohort1": {
+    "n_genes": 2000,
+    "n_samples": 40,
+    "n_control": 20,
+    "n_disease": 20,
+    "frac_zero": 0.0,
+    "n_outlier_samples": 0
+  },
+  "signature_cohort1": {
+    "n_up": 67,
+    "n_down": 68
+  },
+  "recovered_true_up": 67,
+  "replication": {
+    "rank_correlation": 0.17185404096351026,
+    "direction_agreement_sigA_in_B": 0.8592592592592593,
+    "concordant_overlap": 82,
+    "discordant_overlap": 0,
+    "up_up": 42,
+    "down_down": 40
+  },
+  "consensus": {
+    "n_up": 42,
+    "n_down": 40
+  },
+  "top_reversal_compound": "SYN_CPD_000",
+  "top_candidate": "SYN_CPD_003",
+  "top5_cards": [
+    {
+      "compound_id": "SYN_CPD_003",
+      "final_score": 0.6069,
+      "signature_reversal_score": 0.9374625874772804,
+      "replication_score": 0.718,
+      "mechanism_relevance_score": 0.679,
+      "cns_relevance_score": 0.419,
+      "prior_neurodegeneration_evidence_score": 0.134,
+      "safety_evidence_score": 0.57,
+      "evidence_quality_score": 0.222,
+      "risk_penalty": 0.0432,
+      "n_overlap": "82",
+      "moa": "synthetic_reverser",
+      "disclaimer": "Computational hypothesis only. Requires experimental validation and clinical evaluation. Not a treatment recommendation."
+    },
+    {
+      "compound_id": "SYN_CPD_002",
+      "final_score": 0.5991,
+      "signature_reversal_score": 0.9365048268956585,
+      "replication_score": 0.357,
+      "mechanism_relevance_score": 0.743,
+      "cns_relevance_score": 0.783,
+      "prior_neurodegeneration_evidence_score": 0.018,
+      "safety_evidence_score": 0.327,
+      "evidence_quality_score": 0.533,
+      "risk_penalty": 0.0042,
+      "n_overlap": "82",
+      "moa": "synthetic_reverser",
+      "disclaimer": "Computational hypothesis only. Requires experimental validation and clinical evaluation. Not a treatment recommendation."
+    },
+    {
+      "compound_id": "SYN_CPD_004",
+      "final_score": 0.5475,
+      "signature_reversal_score": 0.9410433060153895,
+      "replication_score": 0.815,
+      "mechanism_relevance_score": 0.438,
+      "cns_relevance_score": 0.69,
+      "prior_neurodegeneration_evidence_score": 0.651,
+      "safety_evidence_score": 0.355,
+      "evidence_quality_score": 0.338,
+      "risk_penalty": 0.15,
+      "n_overlap": "82",
+      "moa": "synthetic_reverser",
+      "disclaimer": "Computational hypothesis only. Requires experimental validation and clinical evaluation. Not a treatment recommendation."
+    },
+    {
+      "compound_id": "SYN_CPD_024",
+      "final_score": 0.5105,
+      "signature_reversal_score": 0.5,
+      "replication_score": 0.755,
+      "mechanism_relevance_score": 0.411,
+      "cns_relevance_score": 0.668,
+      "prior_neurodegeneration_evidence_score": 0.727,
+      "safety_evidence_score": 0.616,
+      "evidence_quality_score": 0.734,
+      "risk_penalty": 0.09,
+      "n_overlap": "2",
+      "moa": "synthetic_random",
+      "disclaimer": "Computational hypothesis only. Requires experimental validation and clinical evaluation. Not a treatment recommendation."
+    },
+    {
+      "compound_id": "SYN_CPD_031",
+      "final_score": 0.5091,
+      "signature_reversal_score": 0.5089142857142858,
+      "replication_score": 0.633,
+      "mechanism_relevance_score": 0.487,
+      "cns_relevance_score": 0.521,
+      "prior_neurodegeneration_evidence_score": 0.289,
+      "safety_evidence_score": 0.923,
+      "evidence_quality_score": 0.461,
+      "risk_penalty": 0.0396,
+      "n_overlap": "6",
+      "moa": "synthetic_random",
+      "disclaimer": "Computational hypothesis only. Requires experimental validation and clinical evaluation. Not a treatment recommendation."
+    }
+  ]
+}

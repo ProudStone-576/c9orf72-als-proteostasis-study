@@ -1,0 +1,512 @@
+{
+  "angle": "C9orf72-SPECIFIC signature = C9-ALS effect minus sporadic-ALS effect, cross-tissue replicated. Removes shared-ALS + generic postmortem signal to expose genotype-specific biology.",
+  "caveat": "Small n per group (c9=8, sALS=10, ctrl=8-9/tissue). Directional, underpowered; hypothesis generation only. No clinical claims.",
+  "c9_vs_sals_effect_correlation": {
+    "cerebellum": 0.493,
+    "frontal_cortex": 0.141
+  },
+  "n_c9_specific_per_tissue": {
+    "cerebellum": 139,
+    "frontal_cortex": 176
+  },
+  "core_cross_tissue_n": 27,
+  "core_signature": [
+    {
+      "gene": "TTR",
+      "delta_cerebellum": 2.515,
+      "delta_frontal_cortex": 0.941,
+      "c9_effect_cbl": 2.713,
+      "sals_effect_cbl": 0.198,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "HSPB1",
+      "delta_cerebellum": 2.323,
+      "delta_frontal_cortex": 2.062,
+      "c9_effect_cbl": 2.066,
+      "sals_effect_cbl": -0.257,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "DNAJB1",
+      "delta_cerebellum": 2.109,
+      "delta_frontal_cortex": 1.6,
+      "c9_effect_cbl": 1.938,
+      "sals_effect_cbl": -0.171,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "SERPINH1",
+      "delta_cerebellum": 1.925,
+      "delta_frontal_cortex": 1.816,
+      "c9_effect_cbl": 2.019,
+      "sals_effect_cbl": 0.094,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "SPR",
+      "delta_cerebellum": 1.52,
+      "delta_frontal_cortex": 0.879,
+      "c9_effect_cbl": 1.503,
+      "sals_effect_cbl": -0.017,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "C9orf72",
+      "delta_cerebellum": -1.246,
+      "delta_frontal_cortex": -0.972,
+      "c9_effect_cbl": -1.329,
+      "sals_effect_cbl": -0.083,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "CRYAB",
+      "delta_cerebellum": 1.183,
+      "delta_frontal_cortex": 1.188,
+      "c9_effect_cbl": 1.171,
+      "sals_effect_cbl": -0.012,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "BAG3",
+      "delta_cerebellum": 1.071,
+      "delta_frontal_cortex": 1.848,
+      "c9_effect_cbl": 1.24,
+      "sals_effect_cbl": 0.168,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "TUBGCP5",
+      "delta_cerebellum": -1.007,
+      "delta_frontal_cortex": -0.945,
+      "c9_effect_cbl": -0.741,
+      "sals_effect_cbl": 0.266,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "C7orf61",
+      "delta_cerebellum": 0.974,
+      "delta_frontal_cortex": 1.153,
+      "c9_effect_cbl": 1.139,
+      "sals_effect_cbl": 0.165,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "PPP1R15A",
+      "delta_cerebellum": 0.968,
+      "delta_frontal_cortex": 0.765,
+      "c9_effect_cbl": 0.489,
+      "sals_effect_cbl": -0.479,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "TGIF1",
+      "delta_cerebellum": 0.966,
+      "delta_frontal_cortex": 0.889,
+      "c9_effect_cbl": 1.106,
+      "sals_effect_cbl": 0.14,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "DEDD2",
+      "delta_cerebellum": 0.942,
+      "delta_frontal_cortex": 0.792,
+      "c9_effect_cbl": 0.813,
+      "sals_effect_cbl": -0.13,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "ZNF136",
+      "delta_cerebellum": -0.899,
+      "delta_frontal_cortex": -0.792,
+      "c9_effect_cbl": -0.864,
+      "sals_effect_cbl": 0.035,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "PDK1",
+      "delta_cerebellum": -0.883,
+      "delta_frontal_cortex": -0.809,
+      "c9_effect_cbl": -0.903,
+      "sals_effect_cbl": -0.02,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "C22orf34",
+      "delta_cerebellum": 0.874,
+      "delta_frontal_cortex": 0.906,
+      "c9_effect_cbl": 0.827,
+      "sals_effect_cbl": -0.047,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "FBXO9",
+      "delta_cerebellum": -0.868,
+      "delta_frontal_cortex": -0.964,
+      "c9_effect_cbl": -1.004,
+      "sals_effect_cbl": -0.136,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "CNN2",
+      "delta_cerebellum": 0.863,
+      "delta_frontal_cortex": 0.804,
+      "c9_effect_cbl": 0.884,
+      "sals_effect_cbl": 0.021,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "DDIT3",
+      "delta_cerebellum": 0.838,
+      "delta_frontal_cortex": 0.931,
+      "c9_effect_cbl": 0.681,
+      "sals_effect_cbl": -0.157,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "KIAA1383",
+      "delta_cerebellum": -0.801,
+      "delta_frontal_cortex": -0.796,
+      "c9_effect_cbl": -0.728,
+      "sals_effect_cbl": 0.073,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "CDK2AP2",
+      "delta_cerebellum": 0.785,
+      "delta_frontal_cortex": 0.764,
+      "c9_effect_cbl": 0.645,
+      "sals_effect_cbl": -0.14,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "PXDC1",
+      "delta_cerebellum": 0.778,
+      "delta_frontal_cortex": 0.888,
+      "c9_effect_cbl": 1.003,
+      "sals_effect_cbl": 0.225,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "EPHX1",
+      "delta_cerebellum": 0.777,
+      "delta_frontal_cortex": 0.984,
+      "c9_effect_cbl": 0.6,
+      "sals_effect_cbl": -0.177,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "ARFGEF2",
+      "delta_cerebellum": -0.753,
+      "delta_frontal_cortex": -0.842,
+      "c9_effect_cbl": -0.461,
+      "sals_effect_cbl": 0.293,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "BCAM",
+      "delta_cerebellum": 0.753,
+      "delta_frontal_cortex": 0.759,
+      "c9_effect_cbl": 0.686,
+      "sals_effect_cbl": -0.067,
+      "direction": "up_in_C9"
+    },
+    {
+      "gene": "UNC80",
+      "delta_cerebellum": -0.751,
+      "delta_frontal_cortex": -0.776,
+      "c9_effect_cbl": -0.584,
+      "sals_effect_cbl": 0.167,
+      "direction": "down_in_C9"
+    },
+    {
+      "gene": "TMEM79",
+      "delta_cerebellum": 0.751,
+      "delta_frontal_cortex": 1.084,
+      "c9_effect_cbl": 0.689,
+      "sals_effect_cbl": -0.062,
+      "direction": "up_in_C9"
+    }
+  ],
+  "cerebellum_c9_specific": {
+    "n_up": 57,
+    "n_down": 82
+  },
+  "mechanism_enrichment_top": [
+    {
+      "gene_set": "protein_homeostasis",
+      "overlap": 2,
+      "set_size": 9,
+      "expected": 0.08149306234121556,
+      "fold_enrichment": 24.54196642685851,
+      "pvalue": 0.0028109031251720147,
+      "overlap_genes": "DNAJB1,HSPB1",
+      "padj": 0.028109031251720144
+    },
+    {
+      "gene_set": "dipeptide_repeat_toxicity",
+      "overlap": 1,
+      "set_size": 6,
+      "expected": 0.05432870822747704,
+      "fold_enrichment": 18.406474820143885,
+      "pvalue": 0.053122075101233644,
+      "overlap_genes": "C9orf72",
+      "padj": 0.21742623468879066
+    },
+    {
+      "gene_set": "rna_toxicity",
+      "overlap": 1,
+      "set_size": 8,
+      "expected": 0.07243827763663604,
+      "fold_enrichment": 13.804856115107915,
+      "pvalue": 0.07019919092370186,
+      "overlap_genes": "C9orf72",
+      "padj": 0.21742623468879066
+    },
+    {
+      "gene_set": "autophagy",
+      "overlap": 1,
+      "set_size": 10,
+      "expected": 0.09054784704579506,
+      "fold_enrichment": 11.04388489208633,
+      "pvalue": 0.08697049387551627,
+      "overlap_genes": "C9orf72",
+      "padj": 0.21742623468879066
+    },
+    {
+      "gene_set": "nucleocytoplasmic_transport",
+      "overlap": 0,
+      "set_size": 10,
+      "expected": 0.09054784704579506,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    },
+    {
+      "gene_set": "stress_granules",
+      "overlap": 0,
+      "set_size": 8,
+      "expected": 0.07243827763663604,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    }
+  ],
+  "GO_top": [
+    {
+      "term": "response to unfolded protein (GO:0006986)",
+      "pvalue": 4.529517182243405e-08,
+      "adj_p": 5.195356208033186e-05,
+      "overlap": 7,
+      "genes": "DNAJB1,HSPA1L,BAG3,HSPB8,DDIT3,SERPINH1,HSPB1"
+    },
+    {
+      "term": "regulation of cellular response to heat (GO:1900034)",
+      "pvalue": 1.285345899899635e-06,
+      "adj_p": 0.0006537748418722709,
+      "overlap": 7,
+      "genes": "DNAJB1,HSPA1L,BAG3,HSPB8,FKBP4,IER5,CRYAB"
+    },
+    {
+      "term": "regulation of cellular response to stress (GO:0080135)",
+      "pvalue": 1.7099603536327923e-06,
+      "adj_p": 0.0006537748418722709,
+      "overlap": 8,
+      "genes": "DNAJB1,HSPA1L,BAG3,HSPB8,NUPR1,FKBP4,CRYAB,ATF3"
+    },
+    {
+      "term": "positive regulation of apoptotic signaling pathway (GO:2001235)",
+      "pvalue": 0.0007561164197237897,
+      "adj_p": 0.19506700024766696,
+      "overlap": 4,
+      "genes": "DDIT3,G0S2,NUPR1,DEDD2"
+    },
+    {
+      "term": "cellular response to unfolded protein (GO:0034620)",
+      "pvalue": 0.0008503356593185133,
+      "adj_p": 0.19506700024766696,
+      "overlap": 3,
+      "genes": "HSPA1L,BAG3,HSPB8"
+    },
+    {
+      "term": "regulation of cellular catabolic process (GO:0031329)",
+      "pvalue": 0.0010892252886186237,
+      "adj_p": 0.20156053678429842,
+      "overlap": 4,
+      "genes": "DDIT3,HSPB1,NUPR1,TPCN2"
+    },
+    {
+      "term": "negative regulation of striated muscle cell apoptotic process (GO:0010664)",
+      "pvalue": 0.0013064481687192053,
+      "adj_p": 0.20156053678429842,
+      "overlap": 2,
+      "genes": "BAG3,NUPR1"
+    },
+    {
+      "term": "cellular response to topologically incorrect protein (GO:0035967)",
+      "pvalue": 0.0014058276323229183,
+      "adj_p": 0.20156053678429842,
+      "overlap": 3,
+      "genes": "HSPA1L,BAG3,HSPB8"
+    },
+    {
+      "term": "negative regulation of transcription from RNA polymerase II promoter in response to stress (GO:0097201)",
+      "pvalue": 0.002080586368829221,
+      "adj_p": 0.24348095229858063,
+      "overlap": 2,
+      "genes": "DNAJB1,BAG3"
+    },
+    {
+      "term": "regulation of nitric-oxide synthase activity (GO:0050999)",
+      "pvalue": 0.0025001051599641763,
+      "adj_p": 0.24348095229858063,
+      "overlap": 3,
+      "genes": "SPR,S100A1,APOE"
+    }
+  ],
+  "proteostasis_module_validation": {
+    "module_genes": [
+      "HSPB1",
+      "DNAJB1",
+      "SERPINH1",
+      "CRYAB",
+      "BAG3",
+      "DDIT3",
+      "PPP1R15A",
+      "DEDD2",
+      "TGIF1",
+      "HSPA1A",
+      "HSPA1B",
+      "HSPH1"
+    ],
+    "cerebellum": {
+      "mean_c9": 0.888,
+      "mean_sALS": -0.441,
+      "mean_control": -0.337,
+      "p_c9_vs_sALS": 0.0078,
+      "p_c9_vs_control": 0.0103,
+      "p_sALS_vs_control": 0.5516
+    },
+    "frontal_cortex": {
+      "mean_c9": 0.895,
+      "mean_sALS": -0.406,
+      "mean_control": -0.345,
+      "p_c9_vs_sALS": 0.0078,
+      "p_c9_vs_control": 0.0137,
+      "p_sALS_vs_control": 0.7299
+    }
+  },
+  "lincs_reversal_on_c9_specific": {
+    "n_reversers": 543,
+    "n_concordant": 22,
+    "top15": [
+      {
+        "drug": "ink-128",
+        "revUP": 5.0,
+        "revDOWN": 1.0,
+        "n_sig_reversing": 6.0,
+        "concordant": true
+      },
+      {
+        "drug": "manumycin a",
+        "revUP": 1.0,
+        "revDOWN": 5.0,
+        "n_sig_reversing": 6.0,
+        "concordant": true
+      },
+      {
+        "drug": "sirolimus",
+        "revUP": 3.0,
+        "revDOWN": 3.0,
+        "n_sig_reversing": 6.0,
+        "concordant": true
+      },
+      {
+        "drug": "geldanamycin",
+        "revUP": 2.0,
+        "revDOWN": 4.0,
+        "n_sig_reversing": 6.0,
+        "concordant": true
+      },
+      {
+        "drug": "u-0126",
+        "revUP": 1.0,
+        "revDOWN": 3.0,
+        "n_sig_reversing": 4.0,
+        "concordant": true
+      },
+      {
+        "drug": "dorsomorphin dihydrochloride",
+        "revUP": 1.0,
+        "revDOWN": 3.0,
+        "n_sig_reversing": 4.0,
+        "concordant": true
+      },
+      {
+        "drug": "brd-k82971429",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "mln2238",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "mln4924",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "brd-k12184916",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "b675700.cdx",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "nsc 95397",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "brd-k56653679",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "curcumin",
+        "revUP": 1.0,
+        "revDOWN": 2.0,
+        "n_sig_reversing": 3.0,
+        "concordant": true
+      },
+      {
+        "drug": "pz0013",
+        "revUP": 1.0,
+        "revDOWN": 1.0,
+        "n_sig_reversing": 2.0,
+        "concordant": true
+      }
+    ]
+  }
+}

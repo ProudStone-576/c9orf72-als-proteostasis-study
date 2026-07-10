@@ -1,0 +1,54 @@
+{
+  "note": "External validation of the C9-specific proteostasis module. Hypothesis generation only; no clinical claims.",
+  "GSE275765_iPSC_neurons_C9_vs_Healthy": {
+    "mean_disease": -0.219,
+    "mean_control": 0.219,
+    "n_disease": 21,
+    "n_control": 21,
+    "p_greater": 0.99995,
+    "module_genes_present": [
+      "HSPB1",
+      "DNAJB1",
+      "SERPINH1",
+      "CRYAB",
+      "BAG3",
+      "DDIT3",
+      "PPP1R15A",
+      "DEDD2",
+      "TGIF1",
+      "HSPA1A",
+      "HSPA1B",
+      "HSPH1"
+    ],
+    "sanity_C9orf72": {
+      "c9_mean": 5.433,
+      "healthy_mean": 5.632,
+      "lower_in_c9": true
+    }
+  },
+  "GSE302295_isogenic_microglia_HRE_vs_corrected": {
+    "mean_disease": 0.065,
+    "mean_control": -0.065,
+    "n_disease": 8,
+    "n_control": 8,
+    "p_greater": 0.47956,
+    "module_genes_present": [
+      "HSPB1",
+      "DNAJB1",
+      "SERPINH1",
+      "CRYAB",
+      "BAG3",
+      "DDIT3",
+      "PPP1R15A",
+      "DEDD2",
+      "TGIF1",
+      "HSPA1A",
+      "HSPA1B",
+      "HSPH1"
+    ],
+    "sanity_C9orf72": {
+      "hre_mean": 8.899,
+      "isoctrl_mean": 8.085
+    }
+  }
+}

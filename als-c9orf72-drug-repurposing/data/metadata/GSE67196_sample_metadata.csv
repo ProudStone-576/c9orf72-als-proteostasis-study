@@ -1,0 +1,54 @@
+count_col,title,gsm,tissue_raw,genotype,tissue
+ALS001_fcx,1_FCX,GSM1642279,Frontal Cortex,c9ALS,frontal_cortex
+ALS002_fcx,2_FCX,GSM1642281,Frontal Cortex,c9ALS,frontal_cortex
+ALS006_fcx,6_FCX,GSM1642287,Frontal Cortex,c9ALS,frontal_cortex
+ALS007_fcx,7_FCX,GSM1642293,Frontal Cortex,c9ALS,frontal_cortex
+ALS011_fcx,11_FCX,GSM1642295,Frontal Cortex,sALS,frontal_cortex
+ALS012_fcx,12_FCX,GSM1642297,Frontal Cortex,sALS,frontal_cortex
+ALS013_fcx,13_FCX,GSM1642299,Frontal Cortex,sALS,frontal_cortex
+ALS014_fcx,14_FCX,GSM1642301,Frontal Cortex,sALS,frontal_cortex
+ALS024_fcx,24_FCX,GSM1642315,Frontal Cortex,control,frontal_cortex
+ALS034_fcx,34_FCX,GSM1642283,Frontal Cortex,c9ALS,frontal_cortex
+ALS057_fcx,57_FCX,GSM1642285,Frontal Cortex,c9ALS,frontal_cortex
+ALS062_fcx,62_FCX,GSM1642289,Frontal Cortex,c9ALS,frontal_cortex
+ALS063_fcx,63_FCX,GSM1642291,Frontal Cortex,c9ALS,frontal_cortex
+ALS070_fcx,70_FCX,GSM1642303,Frontal Cortex,sALS,frontal_cortex
+ALS071_fcx,71_FCX,GSM1642305,Frontal Cortex,sALS,frontal_cortex
+ALS072_fcx,72_FCX,GSM1642307,Frontal Cortex,sALS,frontal_cortex
+ALS073_fcx,73_FCX,GSM1642309,Frontal Cortex,sALS,frontal_cortex
+ALS074_fcx,74_FCX,GSM1642311,Frontal Cortex,sALS,frontal_cortex
+ALS075_fcx,75_FCX,GSM1642313,Frontal Cortex,sALS,frontal_cortex
+ALS086_fcx,86_FCX,GSM1642317,Frontal Cortex,control,frontal_cortex
+ALS090_fcx,90_FCX,GSM1642319,Frontal Cortex,control,frontal_cortex
+ALS091_fcx,91_FCX,GSM1642321,Frontal Cortex,control,frontal_cortex
+ALS093_fcx,93_FCX,GSM1642323,Frontal Cortex,control,frontal_cortex
+ALS094_fcx,94_FCX,GSM1642325,Frontal Cortex,control,frontal_cortex
+ALS095_fcx,95_FCX,GSM1642327,Frontal Cortex,control,frontal_cortex
+ALS097_fcx,97_FCX,GSM1642329,Frontal Cortex,control,frontal_cortex
+ALS100_fcx,100_FCX,GSM1642330,Frontal Cortex,control,frontal_cortex
+ALS001_cereb,1_cereb,GSM1642278,Cerebellum,c9ALS,cerebellum
+ALS002_cereb,2_cereb,GSM1642280,Cerebellum,c9ALS,cerebellum
+ALS006_cereb,6_cereb,GSM1642286,Cerebellum,c9ALS,cerebellum
+ALS007_cereb,7_cereb_b,GSM1642292,Cerebellum,c9ALS,cerebellum
+ALS011_cereb,11_cereb,GSM1642294,Cerebellum,sALS,cerebellum
+ALS012_cereb,12_cereb,GSM1642296,Cerebellum,sALS,cerebellum
+ALS013_cereb,13_cereb,GSM1642298,Cerebellum,sALS,cerebellum
+ALS014_cereb,14_cereb,GSM1642300,Cerebellum,sALS,cerebellum
+ALS024_cereb,24_cereb,GSM1642314,Cerebellum,control,cerebellum
+ALS034_cereb,34_cereb,GSM1642282,Cerebellum,c9ALS,cerebellum
+ALS057_cereb,57_cereb,GSM1642284,Cerebellum,c9ALS,cerebellum
+ALS062_cereb,62_cereb,GSM1642288,Cerebellum,c9ALS,cerebellum
+ALS063_cereb,63_cereb,GSM1642290,Cerebellum,c9ALS,cerebellum
+ALS070_cereb,70_cereb,GSM1642302,Cerebellum,sALS,cerebellum
+ALS071_cereb,71_cereb,GSM1642304,Cerebellum,sALS,cerebellum
+ALS072_cereb,72_cereb,GSM1642306,Cerebellum,sALS,cerebellum
+ALS073_cereb,73_cereb_a,GSM1642308,Cerebellum,sALS,cerebellum
+ALS074_cereb,74_cereb,GSM1642310,Cerebellum,sALS,cerebellum
+ALS075_cereb,75_cereb,GSM1642312,Cerebellum,sALS,cerebellum
+ALS086_cereb,86_cereb,GSM1642316,Cerebellum,control,cerebellum
+ALS090_cereb,90_cereb,GSM1642318,Cerebellum,control,cerebellum
+ALS091_cereb,91_cereb,GSM1642320,Cerebellum,control,cerebellum
+ALS093_cereb,93_cereb,GSM1642322,Cerebellum,control,cerebellum
+ALS094_cereb,94_cereb,GSM1642324,Cerebellum,control,cerebellum
+ALS095_cereb,95_cereb,GSM1642326,Cerebellum,control,cerebellum
+ALS097_cereb,97_cereb,GSM1642328,Cerebellum,control,cerebellum

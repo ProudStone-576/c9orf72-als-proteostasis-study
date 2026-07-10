@@ -1,0 +1,59 @@
+{
+  "cohort": "GSE219278 sorted (pseudobulk by donor x cell type)",
+  "locked_modules": "proteostasis + TDP-LOF (v0.1.0, not edited)",
+  "caveat": "n=6/6 per cell type/region. Association, not causality.",
+  "Neurons": {
+    "n_c9als": 12,
+    "n_control": 12,
+    "module_genes_present": 12,
+    "proteostasis": {
+      "mean_c9als": 0.173,
+      "mean_control": -0.173,
+      "delta": 0.345,
+      "p_c9_gt_control": 0.0786
+    },
+    "TDP_LOF": {
+      "mean_c9als": 0.002,
+      "mean_control": -0.002,
+      "delta": 0.004,
+      "p_c9_gt_control": 0.2722
+    },
+    "proteostasis_vs_TDPLOF_rho": -0.202
+  },
+  "OligoLineage": {
+    "n_c9als": 12,
+    "n_control": 12,
+    "module_genes_present": 12,
+    "proteostasis": {
+      "mean_c9als": 0.289,
+      "mean_control": -0.289,
+      "delta": 0.579,
+      "p_c9_gt_control": 0.0152
+    },
+    "TDP_LOF": {
+      "mean_c9als": -0.026,
+      "mean_control": 0.026,
+      "delta": -0.053,
+      "p_c9_gt_control": 0.903
+    },
+    "proteostasis_vs_TDPLOF_rho": -0.06
+  },
+  "OtherGlia": {
+    "n_c9als": 12,
+    "n_control": 12,
+    "module_genes_present": 12,
+    "proteostasis": {
+      "mean_c9als": 0.351,
+      "mean_control": -0.351,
+      "delta": 0.702,
+      "p_c9_gt_control": 0.0026
+    },
+    "TDP_LOF": {
+      "mean_c9als": -0.001,
+      "mean_control": 0.001,
+      "delta": -0.003,
+      "p_c9_gt_control": 0.5345
+    },
+    "proteostasis_vs_TDPLOF_rho": -0.263
+  }
+}

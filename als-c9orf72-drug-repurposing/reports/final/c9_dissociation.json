@@ -1,0 +1,39 @@
+{
+  "note": "Dissociation of the C9-selective proteostasis state from the causal TDP-43 loss-of-function program. Hypothesis only.",
+  "cerebellum": {
+    "proteostasis_C9_gt_sALS_p": 0.0078,
+    "proteostasis_C9_gt_control_p": 0.0103,
+    "TDPLOF_C9_gt_sALS_p": 0.9942,
+    "TDPLOF_sALS_gt_control_p": 0.0506,
+    "proteostasis_means": {
+      "control": -0.34,
+      "sALS": -0.44,
+      "c9ALS": 0.89
+    },
+    "TDPLOF_means": {
+      "control": -0.03,
+      "sALS": 0.1,
+      "c9ALS": -0.1
+    },
+    "proteostasis_vs_TDPLOF_rho": -0.598,
+    "proteostasis_vs_TDPLOF_p": 0.0013
+  },
+  "frontal_cortex": {
+    "proteostasis_C9_gt_sALS_p": 0.0078,
+    "proteostasis_C9_gt_control_p": 0.0137,
+    "TDPLOF_C9_gt_sALS_p": 0.9922,
+    "TDPLOF_sALS_gt_control_p": 0.1352,
+    "proteostasis_means": {
+      "control": -0.34,
+      "sALS": -0.41,
+      "c9ALS": 0.9
+    },
+    "TDPLOF_means": {
+      "control": 0.01,
+      "sALS": 0.14,
+      "c9ALS": -0.19
+    },
+    "proteostasis_vs_TDPLOF_rho": -0.844,
+    "proteostasis_vs_TDPLOF_p": 0.0
+  }
+}

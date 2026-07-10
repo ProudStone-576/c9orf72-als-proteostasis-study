@@ -1,0 +1,161 @@
+{
+  "dataset": "GSE67196 (Prudencio et al., Nat Neurosci 2015)",
+  "note": "Computational hypothesis generation only. Requires experimental validation and clinical evaluation. No clinical claims.",
+  "contrasts": {
+    "frontal_cortex": {
+      "n_c9als": 8,
+      "n_control": 9,
+      "n_genes_tested": 15351,
+      "n_significant": 0,
+      "n_up": 0,
+      "n_down": 0,
+      "top_up": [],
+      "top_down": []
+    },
+    "cerebellum": {
+      "n_c9als": 8,
+      "n_control": 8,
+      "n_genes_tested": 15351,
+      "n_significant": 0,
+      "n_up": 0,
+      "n_down": 0,
+      "top_up": [],
+      "top_down": []
+    }
+  },
+  "replication_fcx_vs_cerebellum": {
+    "rank_correlation": 0.341,
+    "direction_agreement_sigA_in_B": NaN,
+    "concordant_overlap": 0,
+    "discordant_overlap": 0,
+    "up_up": 0,
+    "down_down": 0
+  },
+  "fdr_consensus_signature": {
+    "n_up": 0,
+    "n_down": 0,
+    "note": "empty at FDR<0.05 given small n (underpowered)"
+  },
+  "ranked_consensus_signature": {
+    "n_up": 2,
+    "n_down": 8,
+    "up": [
+      "COL4A2",
+      "POR"
+    ],
+    "down": [
+      "C9orf72",
+      "CASD1",
+      "CRYZL1",
+      "FLJ10661",
+      "LOC100506343",
+      "MIR7-3HG",
+      "PEPD",
+      "PSPC1"
+    ],
+    "note": "top-150/tissue by signed -log10p, intersected across tissues, same direction. Rank-based (CMap/LINCS style), NOT FDR-significant.",
+    "c9orf72_in_signature": true
+  },
+  "mechanism_enrichment_top": [
+    {
+      "gene_set": "dipeptide_repeat_toxicity",
+      "overlap": 1,
+      "set_size": 6,
+      "expected": 0.003908540160250147,
+      "fold_enrichment": 255.85,
+      "pvalue": 0.003902815009774545,
+      "overlap_genes": "C9orf72",
+      "padj": 0.021656900260866474
+    },
+    {
+      "gene_set": "rna_toxicity",
+      "overlap": 1,
+      "set_size": 8,
+      "expected": 0.0052113868803335284,
+      "fold_enrichment": 191.88750000000002,
+      "pvalue": 0.005200703644953876,
+      "overlap_genes": "C9orf72",
+      "padj": 0.021656900260866474
+    },
+    {
+      "gene_set": "autophagy",
+      "overlap": 1,
+      "set_size": 10,
+      "expected": 0.006514233600416911,
+      "fold_enrichment": 153.51,
+      "pvalue": 0.006497070078259942,
+      "overlap_genes": "C9orf72",
+      "padj": 0.021656900260866474
+    },
+    {
+      "gene_set": "nucleocytoplasmic_transport",
+      "overlap": 0,
+      "set_size": 10,
+      "expected": 0.006514233600416911,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    },
+    {
+      "gene_set": "stress_granules",
+      "overlap": 0,
+      "set_size": 8,
+      "expected": 0.0052113868803335284,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    },
+    {
+      "gene_set": "mitochondrial_dysfunction",
+      "overlap": 0,
+      "set_size": 7,
+      "expected": 0.004559963520291838,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    },
+    {
+      "gene_set": "protein_homeostasis",
+      "overlap": 0,
+      "set_size": 9,
+      "expected": 0.00586281024037522,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    },
+    {
+      "gene_set": "neuroinflammation",
+      "overlap": 0,
+      "set_size": 9,
+      "expected": 0.00586281024037522,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    },
+    {
+      "gene_set": "axonal_transport",
+      "overlap": 0,
+      "set_size": 8,
+      "expected": 0.0052113868803335284,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    },
+    {
+      "gene_set": "synaptic_dysfunction",
+      "overlap": 0,
+      "set_size": 9,
+      "expected": 0.00586281024037522,
+      "fold_enrichment": 0.0,
+      "pvalue": 1.0,
+      "overlap_genes": "",
+      "padj": 1.0
+    }
+  ]
+}

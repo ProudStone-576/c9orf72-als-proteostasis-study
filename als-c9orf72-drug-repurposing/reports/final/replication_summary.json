@@ -1,0 +1,35 @@
+{
+  "replication_dataset": "GSE233261 (iPSC-derived neurons, C9orf72 vs control)",
+  "design": "4 C9orf72 vs 3 control (independent lab/model/platform)",
+  "caveat": "Very small n -> directional qualitative replication only, underpowered. Hypothesis generation only; no clinical claims.",
+  "1_c9orf72_positive_control": {
+    "log2fc": -0.452,
+    "pvalue": 0.05822,
+    "cohens_d": -2.27,
+    "down_as_expected": true
+  },
+  "2_rank_correlation_vs_discovery": {
+    "cerebellum": -0.091,
+    "frontal_cortex": -0.04
+  },
+  "2b_direction_agreement_on_discovery_signature": {
+    "cerebellum": 0.368,
+    "frontal_cortex": 0.55
+  },
+  "3_lincs_class_recurrence": {
+    "mTOR_autophagy": {
+      "n_drugs_recurring": 0,
+      "hits": {}
+    },
+    "HSP90_proteostasis": {
+      "n_drugs_recurring": 0,
+      "hits": {}
+    },
+    "BET_bromodomain": {
+      "n_drugs_recurring": 0,
+      "hits": {}
+    }
+  },
+  "n_replication_reversers": 0,
+  "top_replication_reversers": {}
+}

@@ -1,0 +1,32 @@
+# scoring_weights.yaml
+# Transparent, configurable weights for candidate prioritization.
+# final_score = sum(weight_i * component_i) - risk_penalty
+# Compound reversal (molecular) scores are kept SEPARATE from biological
+# evidence scores; both feed the weighted sum below.
+#
+# All component scores are expected on a 0..1 scale before weighting.
+# Weights (excluding risk_penalty) should sum to 1.0.
+
+weights:
+  signature_reversal_score: 0.30      # strength of molecular signature reversal
+  replication_score: 0.20             # replication across independent datasets
+  mechanism_relevance_score: 0.15     # relevance to C9orf72 ALS mechanisms
+  cns_relevance_score: 0.10           # CNS / blood-brain-barrier evidence
+  prior_neurodegeneration_evidence_score: 0.10  # ALS/MND/FTD/neurodegen prior
+  safety_evidence_score: 0.10         # public safety information
+  evidence_quality_score: 0.05        # completeness / quality of evidence
+
+# risk_penalty is SUBTRACTED from the weighted sum. It aggregates known
+# toxicity concerns and missing-data penalties. Expected 0..1 scale.
+risk_penalty:
+  weight: 1.0
+  toxicity_component: 0.6             # weighting inside the penalty
+  missing_data_component: 0.4
+
+# Guardrails: penalize compounds whose signature overlap is too small to trust.
+guardrails:
+  min_overlap_for_full_credit: 25     # genes; below this, reversal is down-weighted
+  missing_data_fields:                # fields that, if absent, add missing-data penalty
+    - cns_relevance_score
+    - safety_evidence_score
+    - prior_neurodegeneration_evidence_score

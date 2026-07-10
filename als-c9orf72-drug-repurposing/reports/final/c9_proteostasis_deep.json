@@ -1,0 +1,77 @@
+{
+  "note": "Deep characterization of the C9-specific proteostasis module. Hypothesis generation only; no clinical claims.",
+  "cerebellum": {
+    "module_vs_C9orf72_all_samples": {
+      "rho": -0.679,
+      "p": 0.00014
+    },
+    "module_vs_C9orf72_within_C9_only": {
+      "rho": -0.738,
+      "p": 0.0366,
+      "n_c9": 8
+    },
+    "branch_balance_by_group": {
+      "control": {
+        "chaperone": -0.384,
+        "isr_maladaptive": -0.241
+      },
+      "sALS": {
+        "chaperone": -0.414,
+        "isr_maladaptive": -0.496
+      },
+      "c9ALS": {
+        "chaperone": 0.901,
+        "isr_maladaptive": 0.862
+      }
+    },
+    "c9_patient_module_scores": [
+      2.47,
+      2.24,
+      1.61,
+      1.23,
+      0.66,
+      -0.28,
+      -0.32,
+      -0.5
+    ],
+    "c9_proteostasis_high_n": 5,
+    "c9_proteostasis_low_n": 3
+  },
+  "frontal_cortex": {
+    "module_vs_C9orf72_all_samples": {
+      "rho": -0.848,
+      "p": 0.0
+    },
+    "module_vs_C9orf72_within_C9_only": {
+      "rho": -0.738,
+      "p": 0.0366,
+      "n_c9": 8
+    },
+    "branch_balance_by_group": {
+      "control": {
+        "chaperone": -0.382,
+        "isr_maladaptive": -0.271
+      },
+      "sALS": {
+        "chaperone": -0.359,
+        "isr_maladaptive": -0.499
+      },
+      "c9ALS": {
+        "chaperone": 0.878,
+        "isr_maladaptive": 0.929
+      }
+    },
+    "c9_patient_module_scores": [
+      2.78,
+      1.79,
+      1.46,
+      1.28,
+      0.56,
+      0.01,
+      -0.33,
+      -0.39
+    ],
+    "c9_proteostasis_high_n": 5,
+    "c9_proteostasis_low_n": 3
+  }
+}

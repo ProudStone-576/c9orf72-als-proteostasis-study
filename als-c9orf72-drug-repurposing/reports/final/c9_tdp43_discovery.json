@@ -1,0 +1,149 @@
+{
+  "claim_track": "C9orf72 -> TDP-43 loss-of-function coupling (Track 4)",
+  "causal_reference": "GSE296714 TDP-43 KD i3-neurons",
+  "discovery_GSE67196": {
+    "cerebellum": {
+      "n": {
+        "c9ALS": 8,
+        "sALS": 10,
+        "control": 8
+      },
+      "sig_genes_used": {
+        "up": 131,
+        "down": 166
+      },
+      "H1_C9_specificity": {
+        "mean_c9": -0.097,
+        "mean_sALS": 0.1,
+        "mean_control": -0.028,
+        "p_c9_gt_control": 0.8359,
+        "p_c9_gt_sALS": 0.9942,
+        "p_sALS_gt_control": 0.0506
+      },
+      "H2_dose_coupling": {
+        "rho_all": 0.361,
+        "p_all": 0.07027,
+        "rho_within_c9": 0.548,
+        "p_within_c9": 0.16,
+        "rho_within_sALS_negctrl": 0.188,
+        "p_within_sALS": 0.6032,
+        "partial_rho_adj_neuronfrac": 0.216,
+        "partial_p": 0.28942,
+        "permutation_null_mean": -0.001,
+        "permutation_p_vs_random_sets": 0.2056
+      }
+    },
+    "frontal_cortex": {
+      "n": {
+        "c9ALS": 8,
+        "sALS": 10,
+        "control": 9
+      },
+      "sig_genes_used": {
+        "up": 131,
+        "down": 166
+      },
+      "H1_C9_specificity": {
+        "mean_c9": -0.191,
+        "mean_sALS": 0.144,
+        "mean_control": 0.01,
+        "p_c9_gt_control": 0.9768,
+        "p_c9_gt_sALS": 0.9922,
+        "p_sALS_gt_control": 0.1352
+      },
+      "H2_dose_coupling": {
+        "rho_all": 0.849,
+        "p_all": 0.0,
+        "rho_within_c9": 0.571,
+        "p_within_c9": 0.139,
+        "rho_within_sALS_negctrl": 0.758,
+        "p_within_sALS": 0.0111,
+        "partial_rho_adj_neuronfrac": 0.608,
+        "partial_p": 0.00078,
+        "permutation_null_mean": -0.025,
+        "permutation_p_vs_random_sets": 0.002
+      }
+    }
+  },
+  "replication_GSE219278_sorted": {
+    "Neurons_MotorCortex": {
+      "n_c9als": 6,
+      "n_control": 6,
+      "mean_c9als": -0.027,
+      "mean_control": 0.027,
+      "p_c9_gt_control": 0.5314,
+      "effect_delta": -0.054,
+      "rho_tdp_vs_c9orf72": 0.058,
+      "sig_genes_used": {
+        "up": 143,
+        "down": 176
+      }
+    },
+    "Neurons_FrontalCortex": {
+      "n_c9als": 6,
+      "n_control": 6,
+      "mean_c9als": 0.034,
+      "mean_control": -0.034,
+      "p_c9_gt_control": 0.066,
+      "effect_delta": 0.068,
+      "rho_tdp_vs_c9orf72": 0.622,
+      "sig_genes_used": {
+        "up": 146,
+        "down": 171
+      }
+    },
+    "OligoLineage_MotorCortex": {
+      "n_c9als": 6,
+      "n_control": 6,
+      "mean_c9als": -0.015,
+      "mean_control": 0.015,
+      "p_c9_gt_control": 0.5314,
+      "effect_delta": -0.031,
+      "rho_tdp_vs_c9orf72": -0.259,
+      "sig_genes_used": {
+        "up": 132,
+        "down": 168
+      }
+    },
+    "OligoLineage_FrontalCortex": {
+      "n_c9als": 6,
+      "n_control": 6,
+      "mean_c9als": -0.04,
+      "mean_control": 0.04,
+      "p_c9_gt_control": 0.8799,
+      "effect_delta": -0.079,
+      "rho_tdp_vs_c9orf72": -0.042,
+      "sig_genes_used": {
+        "up": 129,
+        "down": 170
+      }
+    },
+    "OtherGlia_MotorCortex": {
+      "n_c9als": 6,
+      "n_control": 6,
+      "mean_c9als": 0.013,
+      "mean_control": -0.013,
+      "p_c9_gt_control": 0.5314,
+      "effect_delta": 0.027,
+      "rho_tdp_vs_c9orf72": -0.022,
+      "sig_genes_used": {
+        "up": 149,
+        "down": 177
+      }
+    },
+    "OtherGlia_FrontalCortex": {
+      "n_c9als": 6,
+      "n_control": 6,
+      "mean_c9als": -0.009,
+      "mean_control": 0.009,
+      "p_c9_gt_control": 0.5314,
+      "effect_delta": -0.017,
+      "rho_tdp_vs_c9orf72": 0.268,
+      "sig_genes_used": {
+        "up": 150,
+        "down": 178
+      }
+    }
+  },
+  "caveat": "Discovery + one independent replication. Association, not causality. Hypothesis generation only; no clinical claims."
+}
