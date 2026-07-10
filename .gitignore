@@ -1,0 +1,90 @@
+# ============================================================
+# PRIVACY / DATA PROTECTION — do NOT commit patient-level data
+# ============================================================
+# Raw and patient-level datasets (redistribution not permitted)
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.sav
+*.dta
+*.zip
+*.gz
+*.7z
+*.rar
+
+# Common data directories
+data/
+data/raw/
+data/processed/
+data/external/
+datasets/
+raw/
+private/
+
+# ---- Explicit allowlist: small, license-clean files may be force-added ----
+# Track a file anyway with:  git add -f <path>
+# (e.g. a tiny synthetic sample or metadata template)
+!**/.gitkeep
+!requirements*.txt
+!requirements*.lock.txt
+
+# ============================================================
+# SECRETS / CREDENTIALS
+# ============================================================
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*_secret*
+*secret*.json
+*credential*
+*token*
+.aws/
+.ssh/
+api_keys*
+config.secret.*
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ============================================================
+# Jupyter
+# ============================================================
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ============================================================
+# OS / editor
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

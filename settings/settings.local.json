@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python run_all.py --quiet)",
+      "Bash(python -m pytest)",
+      "Bash(python \"C:/Users/taran/AppData/Local/Temp/claude/C--Users-taran-sample-project-machine-learning-projects-als/6531a373-b968-4f30-b5df-ed7b26f8004c/scratchpad/build_notebooks.py\")"
+    ]
+  },
+  "outputStyle": "Proactive"
+}
